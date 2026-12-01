@@ -16,6 +16,6 @@ metadata:
   namespace: falco
 subsets:
   - addresses:
-      - ip: 192.168.56.100  # 🌟 L'IP del tuo Master
+      - ip: 192.168.56.100  # Master IP
     ports:
       - port: 5001
