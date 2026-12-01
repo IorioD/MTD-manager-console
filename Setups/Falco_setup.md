@@ -2,6 +2,9 @@
 
 This component consumes event flows and evaluates security rules to detect anomalies. As a default setup, it consumes Linux kernel events and is installed on each node of the cluster using a DaemonSet. [Official guide to install Falco in Kubernetes](https://falco.org/docs/getting-started/falco-kubernetes-quickstart/).
 
+The high level view of the updated framework integrated with Falco can be described as follows.
+![Alt text](../img/AMTD-EC.png "AMTD-EC")
+
 ## 1. Install Falco (probes installed on each node)
    1. add the Helm repository using:
    ```sh
