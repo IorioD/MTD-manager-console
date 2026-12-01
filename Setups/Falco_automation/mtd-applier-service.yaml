@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mtd-applier-service
+  namespace: falco
+  labels:
+    app: mtd-rule-applier
+spec:
+  selector:
+    # Questo selettore dice a Kubernetes di mandare il traffico al Pod che ha l'etichetta di Falco
+    app.kubernetes.io/name: falco
+  ports:
+  - name: http-applier
+    protocol: TCP
+    port: 5001        # La porta su cui risponderà il servizio nel cluster
+    targetPort: 5001  # La porta su cui ascolta Flask nel tuo container Applier
+  type: NodePort
+
