@@ -2,7 +2,8 @@
 This directory collects works about Moving Target Defense (MTD) connected to the DEFEDGE organization hosted by `University of Naples Federico II`.
 
 The `Setups` folder collects all the readmes that you need to understand the purpose of this repository:
-1.The [kubernetes guide](Setups/How_to_kubernetes.md) and [ubuntu guide](Setups/Ubuntu_Server.md) guide you to the installation on a local Kubernetes cluster giving the minimum HW specification required.
+
+1. The [kubernetes guide](Setups/How_to_kubernetes.md) and [ubuntu guide](Setups/Ubuntu_Server.md) guide you to the installation on a local Kubernetes cluster giving the minimum HW specification required.
 2. The [Framework description](Setups/Framework_description.md) file describes the first work done in the context of [DEFEDGE - PRIN PNRR 2022 Project]([https://github.com/DEFEDGE](https://defedge.dieti.unina.it/)) where a framework was built to perform MTD techniques on a kubernetes cluster [1] and can be deployed following the [Framework setup](Setups/Framework_setup.md) file. The framework is implemented in JAVA and the source code is in the `src` folder and can be executed with the `build_and_run.sh` script.
 3. In the context of the cluster, you'll install Prometheus for monitoring purposes and you can add [Grafana](Setups/Grafana_setup.md) to interact with a web UI giving access to custom dashboards representing the cluster status.
 4. As a test case, a simple [application](Setups/Bank_setup.md) was implemented and deployed on the system (for further details about the application and its security requirements refer to the [requirement file](Setups/Bank_req_sec.md) and the [dedicated grafana dshboard](Setups/Bank_Grafana_Setup.md) file for monitoring the application status).
