@@ -1,0 +1,55 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: falco-validator
+  namespace: falco
+  labels:
+    app: falco-validator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: falco-validator
+  template:
+    metadata:
+      labels:
+        app: falco-validator
+    spec:
+      tolerations:
+      - key: "node-role.kubernetes.io/control-plane"
+        operator: "Exists"
+        effect: "NoSchedule"
+      - key: "node-role.kubernetes.io/master"
+        operator: "Exists"
+        effect: "NoSchedule"
+      containers:
+      - name: validator
+        image: falco-validator:latest
+        imagePullPolicy: Never
+        # FIX: Forziamo il container a girare come utente root per evitare il bug di containerd
+        securityContext:
+          runAsUser: 0
+          runAsGroup: 0
+        ports:
+        - containerPort: 9090
+        resources:
+          limits:
+            cpu: "200m"
+            memory: "256Mi"
+          requests:
+            cpu: "100m"
+            memory: "128Mi"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: falco-validator-service
+  namespace: falco
+spec:
+  selector:
+    app: falco-validator
+  ports:
+  - protocol: TCP
+    port: 9090
+    targetPort: 9090
+  type: ClusterIP
