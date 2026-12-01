@@ -1,0 +1,417 @@
+{
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://falco-validator-service.falco.svc.cluster.local:9090/validate",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "rule_yaml",
+              "value": "={{ $json.generated_rule_yaml }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        768,
+        64
+      ],
+      "id": "aebc74f5-909a-4f5c-8434-be9aae5ecc81",
+      "name": "HTTP Request3"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "6e50754b-fbc3-4aae-a83e-1022ba0cf39c",
+              "leftValue": "={{ $json.valid }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        976,
+        64
+      ],
+      "id": "d4c4575c-d6f0-4f68-a2b1-aca302eeb2f9",
+      "name": "If1"
+    },
+    {
+      "parameters": {
+        "errorMessage": "={{ $json.error }}"
+      },
+      "type": "n8n-nodes-base.stopAndError",
+      "typeVersion": 1,
+      "position": [
+        1024,
+        224
+      ],
+      "id": "4ead0ac0-d653-4d61-b596-561cbba6822a",
+      "name": "Stop and Error"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "falco-alerts",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -368,
+        -128
+      ],
+      "id": "11ce078d-4abe-4384-9f07-88ec5cd6d3d3",
+      "name": "Falco Alert Receiver",
+      "webhookId": "3a509fa7-f4ec-4f55-bb5f-09828b444f5f"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://mtd-rule-generator.falco.svc.cluster.local:8080/predict",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.body) }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -160,
+        -128
+      ],
+      "id": "2e13be2d-dd51-46eb-b377-336d7d348ddc",
+      "name": "Rule Generator"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://falco-validator-service.falco.svc.cluster.local:9090/validate",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "rule_yaml",
+              "value": "={{ $json.generated_rule_yaml }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        160,
+        -128
+      ],
+      "id": "04c4d638-68ea-4b84-be1f-5ad3231ecd5c",
+      "name": "Validator"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "89e2a074-a0b7-42b5-8c4f-036579dc1d54",
+              "leftValue": "={{ $json.valid }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        352,
+        -128
+      ],
+      "id": "ae958f7c-b2ad-4f47-a28f-f5adeb9764e6",
+      "name": "Is Rule Valid?"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://mtd-applier-service.falco.svc.cluster.local:5001/apply",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "rule_yaml",
+              "value": "={{ $node[\"Rule Generator\"].json.generated_rule_yaml }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        640,
+        -128
+      ],
+      "id": "d27dd027-6c9b-496e-9dbd-0ea707e9d12d",
+      "name": "Enforce Rule"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "efd34dc4-202d-40e3-99ff-621642aeab03",
+              "name": "generated_rule_yaml",
+              "value": "={{ ($json.generated_rule_yaml || $node[\"Validator (Post-Check)\"].json.generated_rule_yaml).split('container and').join('container.id != host and').split('nginx-ingress-c)').join('nginx-ingress-c') }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -16,
+        -128
+      ],
+      "id": "14cddcd6-2fb3-4e9b-82e9-644b35742f84",
+      "name": "Sanitize & Repair Engine"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://mtd-rule-generator.falco.svc.cluster.local:8080/regenerate",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "rule_id",
+              "value": "={{ $('Rule Generator').item.json.rule_id }}"
+            },
+            {
+              "name": "validation_error",
+              "value": "={{ $('Validator').item.json.error }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        416,
+        48
+      ],
+      "id": "a0984c9d-9e94-4639-b4f3-8c2cfa7e76ff",
+      "name": "Validator (Post-Check)"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "efd34dc4-202d-40e3-99ff-621642aeab03",
+              "name": "generated_rule_yaml",
+              "value": "={{ ($json.generated_rule_yaml || $node[\"Validator (Post-Check)\"].json.generated_rule_yaml).split('container and').join('container.id != host and').split('nginx-ingress-c)').join('nginx-ingress-c') }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        592,
+        48
+      ],
+      "id": "0638edd0-24c1-45c6-a1fe-0785bdba001e",
+      "name": "Is Repaired Rule Valid?"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://mtd-applier-service.falco.svc.cluster.local:5001/apply",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "rule_yaml",
+              "value": "={{ $node[\"Rule Generator\"].json.generated_rule_yaml }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        1216,
+        64
+      ],
+      "id": "6bbee099-7b33-4c11-a982-317ffee730a6",
+      "name": "Enforce Rule (Repaired)"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "HTTP Request3": {
+      "main": [
+        [
+          {
+            "node": "If1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If1": {
+      "main": [
+        [
+          {
+            "node": "Enforce Rule (Repaired)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Stop and Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Falco Alert Receiver": {
+      "main": [
+        [
+          {
+            "node": "Rule Generator",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rule Generator": {
+      "main": [
+        [
+          {
+            "node": "Sanitize & Repair Engine",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validator": {
+      "main": [
+        [
+          {
+            "node": "Is Rule Valid?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is Rule Valid?": {
+      "main": [
+        [
+          {
+            "node": "Enforce Rule",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Validator (Post-Check)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sanitize & Repair Engine": {
+      "main": [
+        [
+          {
+            "node": "Validator",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validator (Post-Check)": {
+      "main": [
+        [
+          {
+            "node": "Is Repaired Rule Valid?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is Repaired Rule Valid?": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "0a8c15ae-54d0-44c7-a0a4-5b13749d92d9",
+  "meta": {
+    "instanceId": "5188750f65bffb7847db246d6c3324e09bfccba8d9026ac256676ced817ea82c"
+  },
+  "nodeGroups": [],
+  "id": "vV1u5N1dTntQFVgG",
+  "tags": []
+}
