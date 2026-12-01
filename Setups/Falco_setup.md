@@ -285,3 +285,5 @@ You can now try introducing a malicious pod on the cluster following the [attack
        cd /<PV_PATH_ON_NODE_FROM_STEP_1>/falco-talon-logs/
        # Example: cd /var/openebs/local/pv-62c0a4e7-dc4b-41fb-9eb1-87fe8d37a28b/falco-talon-logs/
    ```
+
+Once Falco setup is complete in the [Falco_automation](Falco_automation) folder, you can find more info about AI integration in the framework. 
