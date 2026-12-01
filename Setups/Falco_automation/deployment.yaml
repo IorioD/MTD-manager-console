@@ -1,0 +1,79 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mtd-rule-generator
+  namespace: falco
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mtd-rule-generator
+  template:
+    metadata:
+      labels:
+        app: mtd-rule-generator
+    spec:
+      # ?? SOLUZIONE DEFINITIVA: Seleziona i nodi che hanno il ruolo 'worker' del tuo cluster
+      nodeSelector:
+        node-role.kubernetes.io/worker: ""
+      
+      containers:
+      - name: rule-generator
+        image: mtd-rule-generator:v4
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 8080
+        env:
+        - name: MODEL_PATH
+          value: /app/data/falco_tactic_classifier.pkl
+        - name: BEHAVIOR_PATH
+          value: /app/data/behavior_dataset.json
+        - name: FALCO_LOCAL_RULES
+          value: /etc/falco/falco_rules.local.yaml
+        - name: DB_PATH
+          value: /app/db/mtd_rules.db
+        volumeMounts:
+        - name: falco-config
+          mountPath: /etc/falco
+        - name: sqlite-storage
+          mountPath: /app/db
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "100m"
+          limits:
+            memory: "512Mi"
+            cpu: "500m"
+      volumes:
+      - name: falco-config
+        hostPath:
+          path: /etc/falco
+          type: Directory
+      - name: sqlite-storage
+        persistentVolumeClaim:
+          claimName: sqlite-pvc
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: sqlite-pvc
+  namespace: falco
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mtd-rule-generator
+  namespace: falco
+spec:
+  selector:
+    app: mtd-rule-generator
+  ports:
+  - port: 8080
+    targetPort: 8080
+  type: ClusterIP
