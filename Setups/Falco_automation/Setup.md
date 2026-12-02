@@ -11,3 +11,5 @@ In the [FlaskAPI](FlaskAPI) folder there are the 3 elements used:
 1. [falco-rule-generator](FlaskAPI/falco-rule-generator) in charge of rule lifecycle management (generation/regeneration/error tracing)
 2. [falco_validator](FlaskAPI/falco-validator) in charge of the validation of the generated rules
 3. [falco_applier](FlaskAPI/falco-applier) in charge of the application of the valid rule (before applying the deployment, in ext applier changes master IP at row 19)
+
+![Alt text](../../img/Automation.png "auto")
