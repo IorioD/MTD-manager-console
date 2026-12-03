@@ -1,0 +1,1082 @@
+[
+  {
+    "rule": "Create Symlink Over Sensitive Files",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "ln",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Create Symlink Over Sensitive Files",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "ln",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Terminal shell in container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "sh",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Read sensitive file untrusted",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "cat",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Terminal shell in container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Search Private Keys or Passwords",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "find",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Clear Log Activities",
+    "priority": "Warning",
+    "tactic_primary": "defense_evasion",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Terminal shell in container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Terminal shell in container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemctl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemctl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemctl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemd-machine",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "journalctl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemd-sysuser",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Read sensitive file untrusted",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "systemd-sysuser",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Read sensitive file untrusted",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "systemd-sysuser",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemd-tmpfile",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemd-sysuser",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Read sensitive file untrusted",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "systemd-sysuser",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Read sensitive file untrusted",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "systemd-sysuser",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemctl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemctl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemd-sysuser",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Read sensitive file untrusted",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "systemd-sysuser",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Read sensitive file untrusted",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "systemd-sysuser",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "dbus-uuidgen",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "systemd-tmpfile",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "arp",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "getcap",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "ip",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "ip",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "arp",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "arping",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Packet socket created in container",
+    "priority": "Notice",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "arping",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Packet socket created in container",
+    "priority": "Notice",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "arping",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "capsh",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "python3.13",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "py3compile",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "python3.13",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "py3compile",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "python3.13",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "py3compile",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "python3.13",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "python3.13",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "py3compile",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "python3.13",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "getcap",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "ip",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Terminal shell in container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "gcc",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "cc1",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "x86_64-linux-gn",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "collect2",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "ld",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Terminal shell in container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Terminal shell in container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "openssl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Terminal shell in container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Read sensitive file untrusted",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "cat",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Terminal shell in container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Drop and execute new binary in container",
+    "priority": "Critical",
+    "tactic_primary": "persistence",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Packet socket created in container",
+    "priority": "Notice",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "arping",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "curl",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Terminal shell in container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Redirect STDOUT/STDIN to Network Connection in Container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Redirect STDOUT/STDIN to Network Connection in Container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Redirect STDOUT/STDIN to Network Connection in Container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Read sensitive file untrusted",
+    "priority": "Warning",
+    "tactic_primary": "credential_access",
+    "n_tactics": 1,
+    "proc_name": "cat",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "discovery",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Redirect STDOUT/STDIN to Network Connection in Container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Redirect STDOUT/STDIN to Network Connection in Container",
+    "priority": "Notice",
+    "tactic_primary": "execution",
+    "n_tactics": 1,
+    "proc_name": "bash",
+    "namespace": "attack",
+    "label": "attack",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "none",
+    "n_tactics": 0,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "normal",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "none",
+    "n_tactics": 0,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "normal",
+    "source": "v3_real"
+  },
+  {
+    "rule": "Contact K8S API Server From Container",
+    "priority": "Notice",
+    "tactic_primary": "none",
+    "n_tactics": 0,
+    "proc_name": "nginx-ingress-c",
+    "namespace": "ingress-nginx",
+    "label": "normal",
+    "source": "v3_real"
+  }
+]
